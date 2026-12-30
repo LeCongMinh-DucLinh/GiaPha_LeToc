@@ -464,7 +464,7 @@
 </head>
 <body>
   <header>
-    <h1>Gia Phả Tộc Lê - Chi 5</h1>
+    <h1>Gia Phả Tộc Lê - Chi 5 Xã Quế An, huyện Quế Sơn, tỉnh Quảng Nam</h1>
     <p>Lưu giữ cội nguồn 18 đời &bull; Tra cứu &amp; kết xuất sơ đồ cây gia phả</p>
     <div class="header-bar">
       <div class="status-badge">
@@ -734,7 +734,15 @@ service cloud.firestore {
       getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged
     } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 
-    const DEFAULT_FIREBASE_CONFIG = null; // Có thể dán trực tiếp object firebaseConfig vào đây
+    const DEFAULT_FIREBASE_CONFIG = {
+  apiKey: "AIzaSyCV0DjiITW5wTdhCgv7-4xOVzJwE2d6B9U",
+  authDomain: "giapha-letoc.firebaseapp.com",
+  projectId: "giapha-letoc",
+  storageBucket: "giapha-letoc.firebasestorage.app",
+  messagingSenderId: "120388858533",
+  appId: "1:120388858533:web:f999dd3333e2197052534c",
+  measurementId: "G-TB46X746EV"
+}; // Có thể dán trực tiếp object firebaseConfig vào đây
     const LS_KEY = "giapha_tocle_chi5_members_v1";
     const LS_FB_KEY = "giapha_tocle_chi5_fbconfig_v1";
 
